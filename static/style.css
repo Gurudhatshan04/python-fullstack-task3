@@ -1,0 +1,14 @@
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+table{
+    border-collapse: collapse;
+    width:70%;
+}
+
+th,td{
+    padding:10px;
+    text-align:center;
+}
